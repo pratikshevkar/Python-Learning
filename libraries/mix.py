@@ -59,14 +59,14 @@ print(df)
 # plt.show()
 
 #line plt
-plt.plot(
-    df["OrderID"],
-    df["revenue"],
-    color ="orange",
-    marker = "*"
-)
-plt.title("revenue across orders")
-plt.xlabel("orderid")
-plt.ylabel("revenue")
-plt.grid(False)
-plt.show()
+# plt.plot(
+#     df["OrderID"],
+#     df["revenue"],
+#     color ="orange",
+#     marker = "*"
+# )
+# plt.title("revenue across orders")
+# plt.xlabel("orderid")
+# plt.ylabel("revenue")
+# plt.grid(False)
+# plt.show()
