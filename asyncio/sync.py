@@ -1,32 +1,34 @@
 # import asyncio
 
-# async def greet(n):
-#     await asyncio.sleep(3)
-#     return n*n
+# async def greet():
+#     print("welcome")
+#     await asyncio.sleep(2)
+#     print("hello")
 
-# async def main():
-#     res = await asyncio.gather(
-#         greet(2),
-#         greet(3),
-#         greet(4)
-#     )
-#     print(res)
+# asyncio.run(greet())
 
-# asyncio.run(main())
+# import asyncio
+
+# async def new():
+#     print("this")
+#     await asyncio.sleep(1)
+#     print("is not")
+#     await asyncio.sleep(2)
+#     print("multithreading")
+
+# asyncio.run(new())
 
 import asyncio
 
-async def main():
-    task = asyncio.create_task(fn2())
-    print("one")
-    print("four")
-    await asyncio.sleep(1)
-    print("five")
+async def tas(t1):
+    print(t1)
+    await asyncio.sleep(2)
+    print(t1)
 
-async def fn2():
-    await asyncio.sleep(1)
-    print("two")
+async def main():
+    await asyncio.gather(
+        tas("t1"),
+        tas("t2")
+    )
 
 asyncio.run(main())
-    
-
